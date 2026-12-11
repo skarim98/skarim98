@@ -32,6 +32,10 @@ I work on financial services projects, where I connect business needs to working
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat&logo=dotnet&logoColor=white)
 
+## ⭐ Featured project
+
+**[SQL Data-Quality Checks on Real Credit Card Data](https://github.com/skarim98/sql-data-quality-checks)**: 14 SQL rules run against 30,000 real credit card customers. Each check is proven by a test with a planted bad row, and GitHub Actions reruns everything on every change. It found 399 undocumented demographic codes and a repayment-status code used by 86% of customers that the data dictionary never defines.
+
 ## 📂 What you'll find here
 
 Projects inspired by financial services work, such as:
