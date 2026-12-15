@@ -1,6 +1,6 @@
 # Hi, I'm Shahin 👋
 
-**Business Systems Analyst · QA Engineer · lifelong tech learner**
+**QA Engineer · Business Systems Analyst · lifelong tech learner**
 
 I work on financial services projects, where I connect business needs to working systems. I started in quality assurance, so I care about getting requirements right and proving that software does what it should. I love picking up new tech tools, and this profile tracks what I'm building and learning.
 
